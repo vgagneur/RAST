@@ -1,6 +1,9 @@
 # Changelog
 
-## 1.1 (in preparation)
+## 1.1 (2026-12-10)
+
+Python version ported and refactored with Claude Opus 5.5 (Anthropic) and checked against MATLAB 1.0 outputs
+(`python/VALIDATION.md`). The MATLAB 1.1 files have not been run (no MATLAB access at release time).
 
 ### Fixed
 - **Best-match choice for near-vertical lines.** In 1.0, a line close to ±90° could match a trace on the other side

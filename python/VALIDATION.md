@@ -5,8 +5,8 @@ edge detection, Hough transform), so that it gives the same lines, scores and ma
 lists what has been checked so far, on test datasets of B2 Ti2AlMo, B2 TiFe, bcc Fe and fcc Ni (and others),
 with N = 100 px, IR = 10°.
 
-**Status:** steps 1 and 2 are done. Step 3 (direct comparison with MATLAB 1.1 output) is pending; until then this
-version is a preview.
+**Status:** steps 1 and 2 are done. Step 3 (comparison with MATLAB 1.1 output) was not done: the MATLAB 1.1 files
+have not been run, as the author had no MATLAB access when 1.1 was released.
 
 ## 1. Image processing and line detection vs MATLAB
 
@@ -37,9 +37,9 @@ RAST-python 1.1 was compared with the same pipeline using the 1.0 rules:
 | Score-threshold rule | `nlines` at every ST equals the number of lines with score ≥ ST (all pictures) |
 | `rast prepare` | rebuilding the Ti2AlMo dataset from its pictures, mask PNGs and an Euler CSV gives identical pictures, masks and Euler angles; MATLAB-made datasets run unchanged |
 
-## 3. Pending: RAST-python 1.1 vs RAST-matlab 1.1
+## 3. Not done: RAST-python 1.1 vs RAST-matlab 1.1
 
-The MATLAB 1.1 files will be run on Ti2AlMo, TiFe, Fe and fcc Ni, and the Python results compared line by line
-(scores, match counts per picture and ST). The acceptance criterion is the one met in section 1: angles equal to
-rounding level, ≥ 99.8 % identical lines, the rest traced to the edge-pixel rounding. This page will be updated
-with the results.
+The MATLAB 1.1 files have not been run. Anyone with MATLAB can do this check: run Ti2AlMo, TiFe, Fe or fcc Ni with
+`matlab/` and with `rast run`, and compare line by line (scores, match counts per picture and ST). The criterion met
+in section 1 applies: angles equal to rounding level, ≥ 99.8 % identical lines, the rest traced to the edge-pixel
+rounding.

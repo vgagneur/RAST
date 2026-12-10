@@ -2,8 +2,10 @@
 
 Requires MATLAB with the Image Processing Toolbox. Keep all `.m` files in one folder, together with your dataset.
 
-> **Status: preview.** These files are v1.0 with the fixes listed in [CHANGELOG.md](../CHANGELOG.md). They are being
-> run on the reference datasets before release. For the exact code of the 2025 paper, use
+> **Status: not tested.** These files are v1.0 with the fixes listed in [CHANGELOG.md](../CHANGELOG.md). They have
+> not been run in MATLAB: the author had no MATLAB access when 1.1 was released. The same fixes are in the Python
+> version, which is tested ([`../python/VALIDATION.md`](../python/VALIDATION.md)); before relying on these files,
+> run one dataset in both and compare. For the exact code of the 2025 paper, use
 > [`../matlab-1.0-legacy`](../matlab-1.0-legacy).
 
 1. **Make a dataset:** run `RAST_Loading.m`. For each picture, choose the file, crop it (drag the area to keep, then

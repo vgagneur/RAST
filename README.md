@@ -16,12 +16,17 @@ RAST is described in:
 | Version | Where | Use it if |
 |---|---|---|
 | **1.0** (MATLAB) | [`matlab-1.0-legacy/`](matlab-1.0-legacy/), or the [`v1.0` tag](https://github.com/vgagneur/RAST/tree/v1.0) | you want to reproduce the paper exactly: this is the code used for it |
-| **1.1 Python** (preview) | [`python/`](python/) | new analyses without a MATLAB licence; tutorials in [`python/docs`](python/docs) |
-| **1.1 MATLAB** (preview) | [`matlab/`](matlab/) | new analyses in MATLAB |
+| **1.1 Python** | [`python/`](python/), or the [`v1.1` tag](https://github.com/vgagneur/RAST/tree/v1.1) | new analyses, no MATLAB licence needed; tutorials in [`python/docs`](python/docs) |
+| **1.1 MATLAB** (not tested) | [`matlab/`](matlab/) | new analyses in MATLAB, once you have checked it yourself (see below) |
 
-**This branch is a preview of RAST 1.1.** 1.1 fixes how near-vertical lines (close to ±90°) are matched and scored,
-and adds a Python version of the whole pipeline. Both 1.1 versions are being checked on the reference datasets
-before release. See [CHANGELOG.md](CHANGELOG.md).
+RAST 1.1 fixes how near-vertical lines (close to ±90°) are matched and scored, and adds a Python version of the whole
+pipeline. See [CHANGELOG.md](CHANGELOG.md).
+
+**How 1.1 was made.** The Python version was ported from the MATLAB code and refactored with the AI model Claude Opus
+5.5 (Anthropic), which also wrote the tutorials and READMEs. It was checked against outputs of the MATLAB 1.0 code
+used in the paper ([python/VALIDATION.md](python/VALIDATION.md)). **The MATLAB 1.1 files have not been run**: the
+author currently has no MATLAB access. They are v1.0 with the same fixes as the Python version; if you use them, compare
+a run with the Python version first. A note from the author: [HUMAN-MADE_README.md](HUMAN-MADE_README.md).
 
 Working with an AI coding agent? It will find its notes in [AGENTS.md](AGENTS.md); see
 [Tutorial 3](python/docs/tutorial_3_ai_agent.md).

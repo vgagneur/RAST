@@ -4,9 +4,9 @@ RAST (Rapid Analysis of Slip Traces) detects slip traces on SEM pictures of inde
 families allowed by each grain's EBSD orientation. This is the Python version of RAST 1.1. It runs the same default
 pipeline as the MATLAB 1.1 files in [`../matlab`](../matlab), and it doesn't need a MATLAB licence.
 
-> **Status: preview.** RAST-python 1.1 is a port of RAST-matlab 1.1 made with the AI model Claude Opus 5.5
-> (Anthropic) and reviewed by V. Gagneur. It is being checked against MATLAB 1.1 outputs; see
-> [VALIDATION.md](VALIDATION.md) for what has been checked so far.
+> RAST-python 1.1 was ported from the MATLAB code and refactored with the AI model Claude Opus 5.5 (Anthropic), and
+> reviewed by V. Gagneur. It was checked against outputs of the MATLAB 1.0 code of the paper; see
+> [VALIDATION.md](VALIDATION.md). It has not been compared with the MATLAB 1.1 files, which have not been run.
 
 ## Install
 
